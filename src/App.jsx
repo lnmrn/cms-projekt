@@ -3,10 +3,10 @@ import Content from "./Content";
 
 function App() {
   return (
-    <div>
+    <main>
       <Banner />
       <Content />
-    </div>
+    </main>
   );
 }
 
